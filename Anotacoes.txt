@@ -1,0 +1,6 @@
+Vetores/Array -- Estáticos
+ - Guardam dados (parecidos com listas) e são usados para
+  gerenciamento dos mesmos.
+  - Existem tipos diferentes.
+
+  curiosidade: Arrays no php fazem tudo.
