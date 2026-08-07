@@ -2,7 +2,7 @@
 
 int main () {
     int numeros[10]; 
-    /*Isso é uma Array, o 5 ali define que podemos guardar 5 valores distintos
+    /*Isso é uma Array, o 10 ali define que podemos guardar 10 valores distintos
      mas inteiros.*/
                     //0, 1, 2
     int valores[3] = {3, 2, 5}; /*Alocando diferentes números em ordem da esquerda para a direita.*/
